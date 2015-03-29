@@ -1,1 +1,7 @@
-School of C# (Test-Driven Learning)
+# Learn C# (Test-Driven Learning)
+
+## Roadmap
+
+* LINQ
+* DLR
+* Functional Programming
